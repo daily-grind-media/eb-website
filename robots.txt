@@ -1,0 +1,5 @@
+# EB THE BULL — robots
+User-agent: *
+Allow: /
+
+Sitemap: https://ebthebull.com/sitemap.xml
